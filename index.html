@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Assignments (6–9)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white p-6 font-sans">
+
+<h1 class="text-3xl font-bold mb-6 text-center">Assignments 6–9 (Single File)</h1>
+
+<div class="space-y-8">
+
+<!-- Assignment 6 -->
+<div class="bg-gray-800 p-4 rounded-xl">
+<h2 class="text-xl font-semibold mb-2">Assignment 6</h2>
+<button onclick="run6()" class="bg-blue-500 px-4 py-2 rounded">Run</button>
+<div id="out6" class="mt-3"></div>
+</div>
+
+<!-- Assignment 7 -->
+<div class="bg-gray-800 p-4 rounded-xl">
+<h2 class="text-xl font-semibold mb-2">Assignment 7</h2>
+<button onclick="run7()" class="bg-green-500 px-4 py-2 rounded">Run</button>
+<div id="out7" class="mt-3"></div>
+</div>
+
+<!-- Assignment 8 -->
+<div class="bg-gray-800 p-4 rounded-xl">
+<h2 class="text-xl font-semibold mb-2">Assignment 8</h2>
+<button onclick="run8()" class="bg-purple-500 px-4 py-2 rounded">Run</button>
+<div id="out8" class="mt-3"></div>
+</div>
+
+<!-- Assignment 9 -->
+<div class="bg-gray-800 p-4 rounded-xl">
+<h2 class="text-xl font-semibold mb-2">Assignment 9</h2>
+<button onclick="run9()" class="bg-red-500 px-4 py-2 rounded">Run</button>
+<div id="out9" class="mt-3"></div>
+</div>
+
+</div>
+
+<script>
+function run6(){
+ let num=10;
+ let out="";
+ out += "Value: "+num+"<br>";
+ out += "++num: "+(++num)+"<br>";
+ out += "num++: "+(num++)+"<br>";
+ out += "--num: "+(--num)+"<br>";
+ out += "num--: "+(num--) +"<br>";
+ document.getElementById("out6").innerHTML=out;
+}
+
+function run7(){
+ let marks=+prompt("Enter marks:");
+ let grade="";
+ if(marks>=80) grade="A+";
+ else if(marks>=70) grade="A";
+ else if(marks>=60) grade="B";
+ else grade="Fail";
+ document.getElementById("out7").innerHTML="Grade: "+grade;
+}
+
+function run8(){
+ let fruits=["Apple","Banana","Mango"];
+ document.getElementById("out8").innerHTML=fruits.join("<br>");
+}
+
+function run9(){
+ let out="";
+ for(let i=1;i<=5;i++){
+   for(let j=1;j<=i;j++){
+     out+="*";
+   }
+   out+="<br>";
+ }
+ document.getElementById("out9").innerHTML=out;
+}
+</script>
+
+</body>
+</html>
